@@ -1,0 +1,27 @@
+
+
+<!-- create html element -->
+<button id="button">add</button>
+
+<div id="container"></div>
+
+
+<script>
+
+   
+
+    var container=document.getElementById("container")
+    
+
+
+    var button=document.getElementById("button")
+    button.addEventListener("click",function(){
+           var heading =document.createElement("h1")
+     
+    heading.textContent="Welcome to My Website"
+     container.append(heading)
+   
+
+    })
+
+</script>

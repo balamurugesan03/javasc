@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Position Easy Task</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial;
+      background: #f2f2f2;
+    }
+
+    .card {
+      
+      width: 250px;
+      height: 300px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      position: relative; /* IMPORTANT */
+      text-align: center;
+      padding-top: 20px;
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: red;
+      color: white;
+      padding: 5px 10px;
+      font-size: 12px;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="badge">NEW</div>
+    <img src="img.jpg">
+    <h3>Bala</h3>
+    <p>Frontend Developer</p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+
+
+
+
+<style>
+
+    .red{
+        background-color: red;
+        height: 100px;
+        width: 100px;
+        }
+
+        .black{
+            background-color: black;
+            height: 100px;
+            width: 100px;
+        }
+</style>
+
+<div class="red"></div>
+<button id="btn1">change</button>
+<button id="btn2"> remove change back</button>
+
+
+
+<script>
+
+    var d =document.querySelector(".red");
+    var btn1=document.getElementById("btn1");
+    
+    btn1.addEventListener("click", function(){
+
+        
+        d.classList.add("black");
+    });
+
+
+
+
+    btn2.addEventListener("click", function(){
+        d.classList.remove("black");
+    });
+
+</script>

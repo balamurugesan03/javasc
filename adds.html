@@ -1,0 +1,47 @@
+
+
+
+<style>
+
+
+.modal {
+  display: none;          
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background: rgba(0,0,0,0.5);
+}
+
+.modal-box {
+  background: white;
+  width: 250px;
+  padding: 20px; 
+  margin: 150px auto;
+  text-align: center;
+}
+</style>
+
+<button id="openBtn">Open Modal</button>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <p>Hello  This is a modal</p>
+    <button id="closeBtn">Close</button>
+  </div>
+</div>
+<script>
+  const modal = document.getElementById("modal");
+  const openBtn = document.getElementById("openBtn");
+  const closeBtn = document.getElementById("closeBtn");
+
+  openBtn.addEventListener("click", function() {
+    modal.style.display = "block";
+  });
+
+  closeBtn.addEventListener("click", function() {
+    modal.style.display = "none";
+  });
+</script>
+
